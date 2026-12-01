@@ -1,0 +1,17 @@
+{
+  "name": "admin-office-plugins",
+  "owner": {
+    "name": "Rama Al Bringi – SCPA",
+    "email": "ramaalbrin@gmail.com"
+  },
+  "metadata": {
+    "description": "Financial advisory plugins by Admin Office for Accounting Solutions & Feasibility Studies | إضافات مالية من مكتب أدمن للحلول المحاسبية ودراسات الجدوى"
+  },
+  "plugins": [
+    {
+      "name": "feasibility-readiness-checker",
+      "source": "./plugins/feasibility-readiness-checker",
+      "description": "Feasibility & Cost Readiness Architect | مدقق جاهزية دراسة الجدوى — Bilingual (Arabic & English) diagnostic for CAPEX, OPEX, working capital and sector risks before building a bankable feasibility study."
+    }
+  ]
+}
